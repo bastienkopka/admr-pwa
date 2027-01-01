@@ -1,4 +1,4 @@
-const CACHE_NAME = 'visites-domicile-v1';
+const CACHE_NAME = 'admr-v2';
 
 // Ressources stables à pré-cacher dès l'installation
 const PRECACHE_URLS = [
